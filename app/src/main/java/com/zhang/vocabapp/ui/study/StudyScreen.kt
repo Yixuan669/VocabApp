@@ -200,7 +200,9 @@ private fun AnswerButton(
             containerColor = MaterialTheme.colorScheme.errorContainer,
             contentColor = MaterialTheme.colorScheme.onErrorContainer
         )
-        else -> ButtonDefaults.outlinedButtonColors()
+        else -> ButtonDefaults.outlinedButtonColors(
+            containerColor = MaterialTheme.colorScheme.surface
+        )
     }
     // Show ✓ / ✗ as well as colours, so feedback does not rely on colour alone (accessibility).
     val label = when {

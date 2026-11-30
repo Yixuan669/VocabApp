@@ -108,7 +108,10 @@ fun SettingsContent(
         )
         OutlinedButton(
             onClick = { showResetDialog = true },
-            colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error),
+            colors = ButtonDefaults.outlinedButtonColors(
+                containerColor = MaterialTheme.colorScheme.surface,
+                contentColor = MaterialTheme.colorScheme.error
+            ),
             modifier = Modifier.fillMaxWidth()
         ) {
             Text("Reset all progress")
